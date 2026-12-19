@@ -1,0 +1,23 @@
+{
+  "challenge": "Crowdfunding App",
+  "version": "1.0",
+  "startedAt": "2026-12-16T00:00:00Z",
+  "currentCheckpoint": "state-machine",
+  "currentQuestion": 0,
+  "checkpoints": {
+    "contributing": {
+      "status": "completed",
+      "method": "coded"
+    },
+    "withdrawing": {
+      "status": "completed",
+      "method": "coded"
+    },
+    "state-machine": {
+      "status": "in_progress"
+    },
+    "receive-function": {
+      "status": "pending"
+    }
+  }
+}
