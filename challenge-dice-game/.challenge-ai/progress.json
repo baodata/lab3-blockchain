@@ -1,0 +1,21 @@
+{
+  "challenge": "Dice Game",
+  "version": "1.0",
+  "startedAt": "2026-12-19T00:00:00Z",
+  "currentCheckpoint": null,
+  "currentQuestion": 0,
+  "checkpoints": {
+    "receive-eth": {
+      "status": "completed",
+      "method": "test"
+    },
+    "rigged-roll": {
+      "status": "completed",
+      "method": "test"
+    },
+    "withdraw": {
+      "status": "completed",
+      "method": "test"
+    }
+  }
+}
