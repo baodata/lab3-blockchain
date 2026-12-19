@@ -1,0 +1,21 @@
+{
+  "challenge": "Token Vendor",
+  "version": "1.0",
+  "startedAt": "2026-12-19T00:00:00Z",
+  "currentCheckpoint": "erc20-token",
+  "currentQuestion": 0,
+  "checkpoints": {
+    "erc20-token": {
+      "status": "in_progress"
+    },
+    "buy-tokens": {
+      "status": "pending"
+    },
+    "ownable-withdraw": {
+      "status": "pending"
+    },
+    "sell-tokens": {
+      "status": "pending"
+    }
+  }
+}
